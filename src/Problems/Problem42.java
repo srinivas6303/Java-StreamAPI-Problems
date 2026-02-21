@@ -4,6 +4,7 @@ import java.util.Arrays;
 
 //Using Java 8 Streams, how do you extract all words from a sentence that contain exactly K vowels?
 public class Problem42 {
+
     public  static  long countVowels(String str){
         return str.chars()
                 .mapToObj(ch->(char) ch)

@@ -15,6 +15,7 @@ public class Problem18 {
                 .findFirst()
                 .orElse(0);
 
+
         System.out.println("Second max value: "+max);
 
     }

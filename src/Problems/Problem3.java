@@ -11,8 +11,9 @@ public class Problem3 {
         List<Integer> list= Arrays.asList(5,6,7,8,10,2);
 
         int maxval=list.stream()
-                .min(Integer::compare)
+                .max(Integer::compare)
                 .orElse(0);
+
 //        int maxval=list.stream()
 //                .max((a,b)->Integer.compare(a,b))
 //                .orElse(0);

@@ -14,6 +14,10 @@ public class Problem6 {
                 .reduce(Integer::sum)
                 .orElse(0);//.reduce(0,(a,b)->a+b);
 
+//        int sum=list.stream()
+//                        .mapToInt(Integer::intValue)
+//                                .sum();
+
         System.out.println(sum);
     }
 }

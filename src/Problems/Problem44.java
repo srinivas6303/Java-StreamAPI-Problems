@@ -11,6 +11,7 @@ import java.util.List;
 public class Problem44 {
     public static void main(String[] args) {
         List<Integer> numbers = Arrays.asList(5, 3, 9, 1, 7);
+
         IntSummaryStatistics stats = numbers.stream()
                 .mapToInt(Integer::intValue)
                 .summaryStatistics();
